@@ -10,13 +10,13 @@ This command reloads the in memory config settings with the ones from the files.
 Permission: starchat.command.admin.setconsolenameformat  
 This sets the format used for the console name to `<format>`
 # /starchat setprivatemessageformat \<format>
-Permission: /starchat.command.admin.setprivatemessageformat  
+Permission: starchat.command.admin.setprivatemessageformat  
 This sets the format used for private messaging to `<format>`
 # /starchat setuseplaceholderapi \<true|false|yes|no>
-Permission: /starchat.command.admin.setuseplaceholderapi  
+Permission: starchat.command.admin.setuseplaceholderapi  
 This sets if the plugin will use PlaceholderAPI . This only matters if PlaceholderAPI is detected
 # /starchat setusecolorpermissions\<true|false|yes|no>
-Permission: /starchat.command.admin.setusecolorpermissions  
+Permission: starchat.command.admin.setusecolorpermissions  
 This sets if the plugin will use the color permissions from StarCore's ColorHandler
 # /starchat list
 Permission: starchat.command.admin.list  
